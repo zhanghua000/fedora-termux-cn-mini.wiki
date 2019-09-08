@@ -1,0 +1,1 @@
+Execute `wget https://gitlab.com/zhanghua000/raw/master/uninstall.sh && chmod +x uninstall.sh && sh uninstall.sh` to uninstall. You have to delete uninstall script manually.
