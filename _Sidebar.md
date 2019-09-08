@@ -1,0 +1,10 @@
+# Fedora Termux CN Wiki
+- [Choose Language](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki)
+   - [简体中文](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/%E4%B8%BB%E9%A1%B5)
+      - [安装方法](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/安装方法)
+      - [常见问题](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/常见问题)
+      - [卸载](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/卸载)
+   - [Englsh](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/Index)
+      - [Install Manual](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/Install-Manual)
+      - [FAQ](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/FAQ)
+      - [Uninstall](https://github.com/zhanghua000/fedora-termux-cn-mini/wiki/Uninstall)
