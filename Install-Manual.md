@@ -4,7 +4,7 @@
 - Software packages
    - Just execute this:<br/> `pkg update && pkg upgrade && pkg install git wget proot -y`
 # Online installation:<br/>
-Execute`wget https://gitlab.com/zhanghua000/fedora-termux-cn/raw/master/Install.sh && chmod +x Install.sh && sh Install.sh`
+Execute`wget https://raw.githubusercontent.com/zhanghua000/fedora-termux-cn-mini/master/Install.sh && chmod +x Install.sh && sh Install.sh`
 # Offline Installation:<br/>
 - Download Image:<br/>
 You can get image from one of the addresses in `ADDRESS.md`
